@@ -1,0 +1,9 @@
+openai
+langchain
+chromadb
+fastapi
+uvicorn
+python-dotenv
+redis
+tavily-python
+pytest
